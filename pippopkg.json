@@ -3,6 +3,49 @@
 	"version": 1.00,
   "packages": [
 	      {
+      "titleId": "PPSA38500",
+      "title": "CODENAME VICE PS5 [PPSA38500 - EUR]",
+      "category": "game",
+      "version": "vPIPPO",
+      "sizeBytes": 211527139328,
+      "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaMfoeRQVny7XjHS-Sz4oPH98nWmnRPP2-AWhJPjEL1mKwKl8Pj87_LFxn&s=10",
+      "description": "<p>FPKG atm is only working up to 11.60, use Dump if you are above. About Dump: SDK is 7.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional. </p>",
+      "downloadLinks": [
+	{
+          "name": "GAME DOWNLOAD.7z [viki]",
+          "url": "https://vikingfile.com/f/kktIQt2AM6"
+        },
+	{
+          "name": "GAME DOWNLOAD.7z [datanodes]",
+          "url": "https://datanodes.to/adhdtiorsk26/CODENAME-VICE-Compressed.7z"
+        },
+	{
+          "name": "GAME DOWNLOAD.7z [filekeeper]",
+          "url": "https://filekeeper.net/8i4rj0kzu5i5/CODENAME-VICE-Compressed.7z"
+        },
+	{
+          "name": "GAME DOWNLOAD.7z [akirabox]",
+          "url": "https://akirabox.com/k0emb954lGVb/file"
+        },
+	{
+          "name": "DLC - DOWNLOAD.zip [viki]",
+          "url": "https://vikingfile.com/f/Z3k4Zqwq3k"
+        },
+	{
+          "name": "DLC - DOWNLOAD.zip [datanodes]",
+          "url": "https://datanodes.to/6uw6ergax73y/13_DLCs_Scene.zip"
+        },
+	{
+          "name": "DLC - DOWNLOAD.zip [filekeeper]",
+          "url": "https://filekeeper.net/4113x74bwar7/13_DLCs_Scene.zip"
+        },
+	{
+          "name": "DLC - DOWNLOAD.zip [akirabox]",
+          "url": "https://akirabox.com/rk9zK0pgyG0l/file"
+        }
+      ]
+    },
+	      {  
       "titleId": "PPSA15210",
       "title": "DRAGON BALL Sparking ZERO Super Limit Breaking NEO Edition PS5 [PPSA15210 - EUR]",
       "category": "game",
