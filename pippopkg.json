@@ -3,11 +3,38 @@
 	"version": 1.00,
   "packages": [
 	      {
+      "titleId": "PPSA34056",
+      "title": "Rayman Legends Retold Deluxe Edition PS5 [PPSA34056 - EUR]",
+      "category": "game",
+      "version": "v01.000",
+      "sizeBytes": 46170898432,
+      "posterUrl": "https://store-images.s-microsoft.com/image/apps.26945.14028234270570467.60414aab-054d-4487-b504-69b52752c290.66732864-f62e-423b-8dcb-164c4444e67c",
+      "description": "<p>FPKG atm is only working up to 11.60, use Dump if you are above. About Dump: SDK is 7.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional. </p>",
+      "downloadLinks": [
+	{
+          "name": "GAME DOWNLOAD.7z [viki]",
+          "url": "https://vikingfile.com/f/3ZdbjpDZ2o"
+        },
+	{
+          "name": "GAME DOWNLOAD.7z [datanodes]",
+          "url": "https://datanodes.to/eryvv1amhx00/PPSA34056-Compressed.7z"
+        },
+	{
+          "name": "GAME DOWNLOAD.7z [filekeeper]",
+          "url": "https://filekeeper.net/tn7ffwcp6844/PPSA34056-Compressed.7z"
+        },
+	{
+          "name": "GAME DOWNLOAD.7z [akirabox]",
+          "url": "https://akirabox.com/9QWmpOvMxGEB/file"
+        }
+      ]
+    },
+	      {
       "titleId": "PPSA24003",
       "title": "Dying Light The Beast Definitive Edition PS5 [PPSA24003 - EUR]",
       "category": "game",
       "version": "v01.007.001",
-      "sizeBytes": 15032385536,
+      "sizeBytes": 42949672960,
       "posterUrl": "https://cdn.loaded.com/media/catalog/product/c/o/cover_art_restored.png",
       "description": "<p>FPKG atm is only working up to 11.60, use Dump if you are above. About Dump: SDK is 7.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional. </p>",
       "downloadLinks": [
