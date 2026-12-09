@@ -3,6 +3,33 @@
 	"version": 1.00,
   "packages": [
 	      {
+      "titleId": "PPSA26175",
+      "title": "MY HERO ACADEMIA Alls Justice Ultimate Edition PS5 [PPSA26175 - USA]",
+      "category": "game",
+      "version": "v01.000.007",
+      "sizeBytes": 23622320128,
+      "posterUrl": "https://cdn11.bigcommerce.com/s-k0hjo2yyrq/images/stencil/1280x1280/products/18676/19675/Packshot_ultimate__55806.1795609504.png?c=1",
+      "description": "<p>FPKG atm is only working up to 11.60, use Dump if you are above. About Dump: SDK is 7.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional. </p>",
+      "downloadLinks": [
+	{
+          "name": "GAME DOWNLOAD.7z [viki]",
+          "url": "https://vikingfile.com/f/oovcStuGNF"
+        },
+	{
+          "name": "GAME DOWNLOAD.7z [datanodes]",
+          "url": "https://datanodes.to/0lmgkabmu7m9/PPSA26175-Compressed.7z"
+        },
+	{
+          "name": "GAME DOWNLOAD.7z [filekeeper]",
+          "url": "https://filekeeper.net/uo0svn8muy1q/PPSA26175-Compressed.7z"
+        },
+	{
+          "name": "GAME DOWNLOAD.7z [akirabox]",
+          "url": "https://akirabox.com/Pbe3Pk9kJmlX/file"
+        }
+      ]
+    },
+	      {
       "titleId": "PPSA01903",
       "title": "Final Fantasy VII Remake Intergrade Deluxe Edition PS5 [PPSA01903 - EUR]",
       "category": "game",
