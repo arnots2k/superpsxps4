@@ -3,6 +3,33 @@
 	"version": 1.00,
   "packages": [
 	      {
+      "titleId": "PPSA15210",
+      "title": "DRAGON BALL Sparking ZERO Super Limit Breaking NEO Edition PS5 [PPSA15210 - EUR]",
+      "category": "game",
+      "version": "v03.000.005",
+      "sizeBytes": 35433480192,
+      "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIGEOVYQ9Vetb9xr7keQra40BYsWMi-235kdrwgsDlLQ1C3Osww6DhV6U&s=10",
+      "description": "<p>FPKG atm is only working up to 11.60, use Dump if you are above. About Dump: SDK is 7.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional. </p>",
+      "downloadLinks": [
+	{
+          "name": "GAME DOWNLOAD.7z [viki]",
+          "url": "https://vikingfile.com/f/LqARi9EHb5"
+        },
+	{
+          "name": "GAME DOWNLOAD.7z [datanodes]",
+          "url": "https://datanodes.to/9uwepo56rp5y/PPSA15210-Compressed.7z"
+        },
+	{
+          "name": "GAME DOWNLOAD.7z [filekeeper]",
+          "url": "https://filekeeper.net/5v9th06k87gr/PPSA15210-Compressed.7z"
+        },
+	{
+          "name": "GAME DOWNLOAD.7z [akirabox]",
+          "url": "https://akirabox.com/RMKGJ0p8V31o/file"
+        }
+      ]
+    },
+	      {
       "titleId": "PPSA34056",
       "title": "Rayman Legends Retold Deluxe Edition PS5 [PPSA34056 - EUR]",
       "category": "game",
