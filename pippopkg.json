@@ -3,6 +3,33 @@
 	"version": 1.00,
   "packages": [
 	      {
+      "titleId": "PPSA34015",
+      "title": "EA SPORTS FC 27 PS5 [PPSA34015 – EUR]",
+      "category": "game",
+      "version": "v01.000.003",
+      "sizeBytes": 65498251264,
+      "posterUrl": "https://www.superpsx.com/wp-content/uploads/2026/10/EA-SPORTS-FC-27-PS5.jpg",
+      "description": "<p>FPKG atm is only working up to 11.60, use Dump if you are above. About Dump: SDK is 7.xx, separated BackPort Folder included. About FPKG: BackPort already included on Base, separated Original Files PKG included, optional. </p>",
+      "downloadLinks": [
+	{
+          "name": "FPKG - GAME DOWNLOAD.7z [viki]",
+          "url": "https://vik1ngfile.site/f/8jPXJtnAJF"
+        },
+	{
+          "name": "FPKG - GAME DOWNLOAD.7z [akirabox]",
+          "url": "https://akirabox.to/0Kezk750ezD1/file"
+        },
+	{
+          "name": "FPKG - GAME DOWNLOAD.7z [akirabox]",
+          "url": "https://datanodes.to/download"
+        },
+	{
+          "name": "DLC - DOWNLOAD [mocha]",
+          "url": "https://mocha.my/share/Nt_YsrwMaH0f2875p2jDudQjMc5yXMYB"
+        }
+      ]
+    },
+	      {
       "titleId": "PPSA38500",
       "title": "CODENAME VICE PS5 [PPSA38500 - EUR]",
       "category": "game",
