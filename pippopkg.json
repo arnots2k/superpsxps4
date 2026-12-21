@@ -3,6 +3,33 @@
 	"version": 1.00,
   "packages": [
 	      {
+      "titleId": "PPSA21564",
+      "title": "ASTRO BOT Deluxe Edition PS5 [PPSA21564 – USA]",
+      "category": "game",
+      "version": "v01.019",
+      "sizeBytes": 39728447488,
+      "posterUrl": "https://www.superpsx.com/wp-content/uploads/2026/01/ASTRO-BOT-PS5.webp",
+      "description": "<p>ASTRO BOT is a charming and highly polished platforming adventure developed by Team Asobi exclusively for PlayStation 5. Built to showcase the power of the PS5 and DualSense controller, the game delivers joyful exploration, creative level design, and heartfelt tributes to PlayStation history. Players guide Astro through vibrant worlds filled with clever challenges, collectibles, and memorable moments. ASTRO BOT PS5 game is available for download and installation. Game updates and DLCs can be seamlessly installed on an exploited PlayStation 5.</p>",
+      "downloadLinks": [
+	{
+          "name": "FPKG - GAME DOWNLOAD [mocha]",
+          "url": "https://mocha.my/share/rNoh4WUk_wXK3FlpILwYJ3yjKAPP8Zr0"
+        },
+	{
+          "name": "FPKG - GAME DOWNLOAD [viki]",
+          "url": "https://vikingfile.com/f/RT5E6HtOfF"
+        },
+	{
+          "name": "DLC - DOWNLOAD [mocha]",
+          "url": "https://mocha.my/share/2sWxhqyboOYyq_DqbdLVVAvq6iePIqya"
+        },
+	{
+          "name": "DLC - DOWNLOAD [viki]",
+          "url": "https://vikingfile.com/f/lDr6K0o9Vz"
+        }
+      ]
+    },
+	      {
       "titleId": "PPSA27158",
       "title": "Dispatch PS5 [PPSA27158 – ASIA]",
       "category": "game",
