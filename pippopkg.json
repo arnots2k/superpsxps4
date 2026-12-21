@@ -3,6 +3,25 @@
 	"version": 1.00,
   "packages": [
 	      {
+      "titleId": "PPSA27158",
+      "title": "Dispatch PS5 [PPSA27158 – ASIA]",
+      "category": "game",
+      "version": "v01.000.013",
+      "sizeBytes": 15032385536,
+      "posterUrl": "https://www.superpsx.com/wp-content/uploads/2026/10/Dispatch-PS5.jpg",
+      "description": "<p>Dispatch is a superhero workplace comedy adventure game that puts players in the role of Robert Robertson, a former superhero whose career takes an unexpected turn after his super-suit is destroyed. Developed by AdHoc Studio, the game combines cinematic storytelling, strategic decision-making, and character-driven humor. Manage a team of misfit heroes, respond to emergencies, build relationships, and shape the story through your choices. Dispatch PS5 is available for download and installation.</p>",
+      "downloadLinks": [
+	{
+          "name": "FPKG - GAME DOWNLOAD [mocha]",
+          "url": "https://mocha.my/share/RzM4W94QoeBgbZ_nYqjOZLxJ1mEV99EF"
+        },
+	{
+          "name": "FPKG - GAME DOWNLOAD [viki]",
+          "url": "https://vikingfile.com/f/3pMekmX6d1"
+        }
+      ]
+    },
+	      {
       "titleId": "PPSA02633",
       "title": "Street Fighter 6 Fighters Edition PS5 [PPSA02633 – EUR]",
       "category": "game",
