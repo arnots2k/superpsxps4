@@ -3,6 +3,33 @@
 	"version": 1.00,
   "packages": [
 	      {
+      "titleId": "PPSA02633",
+      "title": "Street Fighter 6 Fighters Edition PS5 [PPSA02633 – EUR]",
+      "category": "game",
+      "version": "v01.000.034",
+      "sizeBytes": 84825604096,
+      "posterUrl": "https://www.superpsx.com/wp-content/uploads/2025/03/Street-Fighter-6-Fighters-Edition-PS5.jpg",
+      "description": "<p>Street Fighter 6 is the latest installment in the legendary fighting game series. Experience fast-paced combat, iconic characters, and thrilling multiplayer action on PlayStation 5. The Street Fighter 6 PS5 game is available for download and installation. Game updates and DLCs can be seamlessly installed on an exploited PlayStation 5.</p>",
+      "downloadLinks": [
+	{
+          "name": "FPKG - GAME DOWNLOAD [mocha]",
+          "url": "https://mocha.my/share/EkBGZpzQJ0WBJiDxrmqRzbbBw445XJxh"
+        },
+	{
+          "name": "FPKG - GAME DOWNLOAD [viki]",
+          "url": "https://vikingfile.com/f/ZjTKRBTZwi"
+        },
+	{
+          "name": "DLC - DOWNLOAD [mocha]",
+          "url": "https://mocha.my/share/xjl-4oKW3VVVjgwMYU-SNY6I6RusuQQE"
+        },
+	{
+          "name": "DLC - DOWNLOAD [viki]",
+          "url": "https://vikingfile.com/f/rN7vbm6CkN"
+        }
+      ]
+    },
+	      {
       "titleId": "PPSA08668",
       "title": "Final Fantasy VII Rebirth Deluxe Edition PS5 [PPSA08668 – EUR]",
       "category": "game",
