@@ -3,6 +3,33 @@
 	"version": 1.00,
   "packages": [
 	      {
+      "titleId": "PPSA34547",
+      "title": "CONTROL Resonant PS5 [PPSA34547 – EUR]",
+      "category": "game",
+      "version": "v01.300.300",
+      "sizeBytes": 284825604096,
+      "posterUrl": "https://www.superpsx.com/wp-content/uploads/2026/10/CONTROL-Resonant-PS5.jpg",
+      "description": "<p>CONTROL Resonant is an action-adventure RPG that takes players into a warped version of Manhattan where paranormal forces have transformed reality itself. Developed and published by Remedy Entertainment, the game follows Dylan Faden as he steps beyond the Oldest House to confront a new supernatural crisis. Explore impossible environments, master evolving paranormal abilities, and wield the shapeshifting Aberrant weapon as you battle mysterious entities and uncover the secrets surrounding Dylan and his sister Jesse. CONTROL Resonant PS5 game delivers a surreal, atmospheric experience combining exploration, combat, character progression, and a reality-bending narrative. </p>",
+      "downloadLinks": [
+	{
+          "name": "FPKG - GAME DOWNLOAD [mocha]",
+          "url": "https://mocha.my/share/opAYPa1hYlSIcu6O1vRjVSlYJVjNhff8"
+        },
+	{
+          "name": "FPKG - GAME DOWNLOAD [viki]",
+          "url": "https://vikingfile.com/f/dQWG61fDfW"
+        },
+	{
+          "name": "DLC - DOWNLOAD [mocha]",
+          "url": "https://mocha.my/share/VAQh_WnxBQeY1jAFcixn3A0LxtYkyyRh"
+        },
+	{
+          "name": "DLC - DOWNLOAD [viki]",
+          "url": "https://vikingfile.com/f/9aHGxGclDR"
+        }
+      ]
+    },
+	      {
       "titleId": "PPSA08668",
       "title": "Final Fantasy VII Rebirth Deluxe Edition PS5 [PPSA08668 – EUR]",
       "category": "game",
