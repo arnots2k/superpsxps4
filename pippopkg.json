@@ -2,6 +2,33 @@
   "name": "Pippo PS5 FPKG by ARNOTS",
 	"version": 1.00,
   "packages": [
+	      {
+      "titleId": "PPSA08668",
+      "title": "Final Fantasy VII Rebirth Deluxe Edition PS5 [PPSA08668 – EUR]",
+      "category": "game",
+      "version": "v01.080",
+      "sizeBytes": 163208757248,
+      "posterUrl": "https://www.superpsx.com/wp-content/uploads/2026/06/Final-Fantasy-VII-Rebirth-PS5.jpg",
+      "description": "<p>Final Fantasy VII Rebirth is a story-driven action RPG developed and published by Square Enix, serving as the second installment in the Final Fantasy VII Remake trilogy. Players continue the journey of Cloud Strife and his allies as they escape Midgar and explore a vast, beautifully reimagined world filled with danger, discovery, and emotional storytelling. Featuring real-time combat blended with strategic command mechanics, Final Fantasy VII Rebirth delivers a cinematic and expansive adventure on PlayStation 5. </p>",
+      "downloadLinks": [
+	{
+          "name": "FPKG - GAME DOWNLOAD [mocha]",
+          "url": "https://mocha.my/share/_BLFK3QiyDlmTXtStjzXgmNNQ-G-gZcH"
+        },
+	{
+          "name": "FPKG - GAME DOWNLOAD [viki]",
+          "url": "https://vikingfile.com/f/O4MhkQjk7w"
+        },
+	{
+          "name": "DLC - DOWNLOAD [mocha]",
+          "url": "https://mocha.my/share/hG2qfpS4ge2scO0N7XLmriiMNv2vB3EQ"
+        },
+	{
+          "name": "DLC - DOWNLOAD [viki]",
+          "url": "https://vikingfile.com/f/v4N9AeFiGP"
+        }
+      ]
+    },
 	  	      {
       "titleId": "PPSA34579",
       "title": "Phantom Blade Zero PS5 [PPSA34579 – EUR]",
