@@ -3,6 +3,33 @@
 	"version": 1.00,
   "packages": [
 	      {
+      "titleId": "PPSA01649",
+      "title": "Call of Duty Modern Warfare 4 PS5 [PPSA01649 – USA]",
+      "category": "game",
+      "version": "v01.113.000",
+      "sizeBytes": 71103183585,
+      "posterUrl": "https://www.superpsx.com/wp-content/uploads/2026/12/Call-of-Duty-Modern-Warfare-4-PS5.jpg",
+      "description": "<p>Call of Duty: Modern Warfare 4 is an action game published by Activision Blizzard Int’l BV, set against a war that begins with North Korea’s invasion of South Korea. It arrives on PlayStation 5 on October 22, 2026. The story follows a young group of South Korean soldiers trying to survive as the front collapses, while Captain Price pursues a personal mission from the shadows; their paths cross as the invasion’s forces push the conflict beyond control. </p>",
+      "downloadLinks": [
+	{
+          "name": "FPKG - GAME DOWNLOAD [mocha]",
+          "url": "https://mocha.my/share/U6iWc6t2V6h2NsxgRnFgZF97USzoWpf7"
+        },
+	{
+          "name": "FPKG - GAME DOWNLOAD [viki]",
+          "url": "https://vikingfile.com/f/90nUNVa1bs"
+        },
+	{
+          "name": "Original Files 13.xx+ [mocha]",
+          "url": "https://www.superpsx.com/go/mocha/UNpEYEy0fP1Dgo1zMCFDklP3HkfX-R1_/"
+        },
+	{
+          "name": "Original Files 13.xx+ [viki]",
+          "url": "https://vikingfile.com/f/RVCwPBo24g"
+        }
+      ]
+    },
+	      {
       "titleId": "PPSA34579",
       "title": "Phantom Blade Zero PS5 [PPSA34579 – USA]",
       "category": "game",
