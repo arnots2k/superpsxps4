@@ -3,6 +3,33 @@
 	"version": 1.00,
   "packages": [
 	      {
+      "titleId": "PPSA01576",
+      "title": "Avatar Frontiers of Pandora Complete Edition PS5 [PPSA01576 – USA]",
+      "category": "game",
+      "version": "v01.020.000",
+      "sizeBytes": 99857989632,
+      "posterUrl": "https://www.superpsx.com/wp-content/uploads/2026/02/Avatar-Frontiers-of-Pandora-PS5.webp",
+      "description": "<p>Avatar: Frontiers of Pandora is an open-world action-adventure set in the visually stunning world of Pandora, developed by Ubisoft. Players explore vast alien landscapes, encounter exotic wildlife, and engage in dynamic combat as they unravel the mysteries of the Frontier. With immersive storytelling and environmental interaction, the game brings the Avatar universe to life in a next-generation experience. </p>",
+      "downloadLinks": [
+	{
+          "name": "FPKG - GAME DOWNLOAD [viki]",
+          "url": "https://vikingfile.com/f/ulDmab4j0N"
+        },
+	{
+          "name": "FPKG - GAME DOWNLOAD [filek]",
+          "url": "https://filekeeper.net/ltf8a18ug0yk"
+        },
+	{
+          "name": "DLC - DOWNLOAD [viki]",
+          "url": "https://vikingfile.com/f/bhq8CM5Zi2"
+        },
+	{
+          "name": "DLC - DOWNLOAD [filek]",
+          "url": "https://filekeeper.net/7yu0az03l2nr"
+        }
+      ]
+    },
+	      {
       "titleId": "PPSA01631",
       "title": "Marvel’s Avengers Definitive Edition PS5 [PPSA01631 – USA]",
       "category": "game",
