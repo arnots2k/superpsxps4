@@ -3,6 +3,25 @@
 	"version": 1.00,
   "packages": [
 	      {
+      "titleId": "PPSA01631",
+      "title": "Marvel’s Avengers Definitive Edition PS5 [PPSA01631 – USA]",
+      "category": "game",
+      "version": "v01.000.055",
+      "sizeBytes": 144955146240,
+      "posterUrl": "https://www.superpsx.com/wp-content/uploads/2026/07/Marvels-Avengers-Definitive-Edition-PS5.jpg",
+      "description": "<p>Marvel’s Avengers Definitive Edition is an action-adventure superhero game that lets players assemble Earth’s Mightiest Heroes and experience an original Marvel story. Developed by Crystal Dynamics and published by Square Enix, the game features iconic heroes including Iron Man, Captain America, Thor, Hulk, Black Widow, and Ms. Marvel as they battle powerful enemies and uncover dangerous threats. </p>",
+      "downloadLinks": [
+	{
+          "name": "FPKG - GAME DOWNLOAD [viki]",
+          "url": "https://vikingfile.com/f/YOh1Cl3uOh"
+        },
+	{
+          "name": "FPKG - GAME DOWNLOAD [filek]",
+          "url": "https://filekeeper.net/6ylbtczw3keu"
+        }
+      ]
+    },
+	      {
       "titleId": "PPSA28183",
       "title": "Assassins Creed Black Flag Resynced Deluxe Edition PS5 [PPSA28183 – EUR]",
       "category": "game",
