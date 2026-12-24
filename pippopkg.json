@@ -3,6 +3,33 @@
 	"version": 1.00,
   "packages": [
 	      {
+      "titleId": "PPSA01716",
+      "title": "Need for Speed Unbound PS5 [PPSA01716 – USA]",
+      "category": "game",
+      "version": "v01.000.031",
+      "sizeBytes": 32212254720,
+      "posterUrl": "https://www.superpsx.com/wp-content/uploads/2026/02/Need-for-Speed-Unbound-PS5.webp",
+      "description": "<p> Need for Speed Unbound is a high-octane street racing game that blends stylized visuals with intense racing action. Developed by Criterion Games and published by EA, the game features a vibrant open world, extensive vehicle customization, and adrenaline-fueled races against rival crews. With a unique art style that mixes realism with expressive graphics, Need for Speed Unbound delivers an unforgettable racing experience. </p>",
+      "downloadLinks": [
+	{
+          "name": "FPKG - GAME DOWNLOAD [viki]",
+          "url": "https://vikingfile.com/f/T9VV7Z7DfB"
+        },
+	{
+          "name": "FPKG - GAME DOWNLOAD [filek]",
+          "url": "https://filekeeper.net/8ttprz56zk0w"
+        },
+	{
+          "name": "DLC - DOWNLOAD [viki]",
+          "url": "https://vikingfile.com/f/AQyK9ENn3Y"
+        },
+	{
+          "name": "DLC - DOWNLOAD [filek]",
+          "url": "https://filekeeper.net/oujkiry5fil9/%5BSPSX%5D-Need.for.Speed.Unbound-PPSA01716-USA_DLCs-PS5.rar"
+        }
+      ]
+    },
+	      {
       "titleId": "PPSA01576",
       "title": "Avatar Frontiers of Pandora Complete Edition PS5 [PPSA01576 – USA]",
       "category": "game",
